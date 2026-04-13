@@ -1,0 +1,40 @@
+# Test Profile Configuration
+spring:
+  config:
+    activate:
+      on-profile: test
+  
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: password
+  
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+        use_sql_comments: false
+
+logging:
+  level:
+    com.luca.sales: INFO
+    org.hibernate.SQL: WARN
+    org.springframework.security: WARN
+    root: ERROR
+
+# Test-specific configurations
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+# Disable security for tests
+security:
+  basic:
+    enabled: false
