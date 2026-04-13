@@ -397,14 +397,6 @@ mvn verify
 mvn jacoco:report
 ```
 
-## Contribuir
-
-Este proyecto sigue principios Clean Core de SAP. Al contribuir:
-1. Mantener la arquitectura equivalente RAP
-2. Agregar validaciones apropiadas para nuevas reglas de negocio
-3. Usar proyecciones para exposición externa de datos
-4. Incluir pruebas unitarias comprehensivas
-
 ## Licencia
 
 MIT License - ver archivo [LICENSE](LICENSE) para detalles.
